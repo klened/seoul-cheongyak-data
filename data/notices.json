@@ -866,6 +866,70 @@
  },
  {
   "sme": false,
+  "seen": "2026-12-04",
+  "id": "ahx-2026950102",
+  "src": "청약홈",
+  "cat": "오피스텔·도시형",
+  "name": "왕십리역 어반홈스 A동",
+  "gu": "성동구",
+  "start": "2026-12-09",
+  "end": "2026-12-15",
+  "ann": "2026-12-18",
+  "units": "17세대",
+  "who": "오피스텔",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026950102&pblancNo=2026950102&houseSecd=02",
+  "types": [
+   {
+    "t": "32E",
+    "area": 32.84,
+    "n": 1,
+    "amt": 57018
+   },
+   {
+    "t": "35A",
+    "area": 35.83,
+    "n": 3,
+    "amt": 59520
+   },
+   {
+    "t": "36C",
+    "area": 36.25,
+    "n": 5,
+    "amt": 59312
+   },
+   {
+    "t": "37B",
+    "area": 37.05,
+    "n": 3,
+    "amt": 59520
+   },
+   {
+    "t": "37F",
+    "area": 37.26,
+    "n": 1,
+    "amt": 58478
+   },
+   {
+    "t": "38D",
+    "area": 38.04,
+    "n": 4,
+    "amt": 58999
+   }
+  ],
+  "docUrl": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026950102&pblancNo=2026950102&atchmnflSeqNo=2036010&atchmnflSn=3",
+  "el": [
+   {
+    "n": "오피스텔·도시형",
+    "age": [
+     19,
+     200
+    ],
+    "v": 0
+   }
+  ]
+ },
+ {
+  "sme": false,
   "seen": "2026-11-20",
   "id": "lh-2015122300021098",
   "src": "LH",
@@ -945,6 +1009,100 @@
   "who": "행복주택",
   "note": "LH 공고 상태: 공고중",
   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021145&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+  "el": [
+   {
+    "n": "LH 임대",
+    "age": [
+     19,
+     200
+    ],
+    "v": 0
+   }
+  ]
+ },
+ {
+  "sme": false,
+  "seen": "2026-12-04",
+  "id": "lh-2015122300021156",
+  "src": "LH",
+  "cat": "LH 임대",
+  "name": "[서울지역본부] 26년 4차 신혼·신생아 매입임대Ⅰ 예비입주자 모집공고",
+  "end": "2026-12-16",
+  "posted": "2026-12-03",
+  "who": "매입임대",
+  "note": "LH 공고 상태: 공고중",
+  "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021156&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+  "el": [
+   {
+    "n": "신혼부부",
+    "m": [
+     "newly",
+     "engaged",
+     "parent"
+    ],
+    "v": 0
+   }
+  ]
+ },
+ {
+  "sme": false,
+  "seen": "2026-12-04",
+  "id": "lh-2015122300021157",
+  "src": "LH",
+  "cat": "LH 임대",
+  "name": "[서울지역본부] 26년 4차 신혼·신생아매입임대주택Ⅱ(전세형) 예비입주자 모집공고",
+  "end": "2026-12-16",
+  "posted": "2026-12-03",
+  "who": "매입임대",
+  "note": "LH 공고 상태: 공고중",
+  "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021157&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+  "el": [
+   {
+    "n": "신혼부부",
+    "m": [
+     "newly",
+     "engaged",
+     "parent"
+    ],
+    "v": 0
+   }
+  ]
+ },
+ {
+  "sme": false,
+  "seen": "2026-12-04",
+  "id": "lh-2015122300021160",
+  "src": "LH",
+  "cat": "LH 임대",
+  "name": "[서울지역본부] 26년 4차 청년 매입임대주택 예비입주자 모집공고",
+  "end": "2026-12-16",
+  "posted": "2026-12-03",
+  "who": "매입임대",
+  "note": "LH 공고 상태: 공고중",
+  "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021160&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+  "el": [
+   {
+    "n": "LH 임대",
+    "age": [
+     19,
+     200
+    ],
+    "v": 0
+   }
+  ]
+ },
+ {
+  "sme": false,
+  "seen": "2026-12-04",
+  "id": "lh-2015122300021163",
+  "src": "LH",
+  "cat": "LH 임대",
+  "name": "[서울지역본부] 26년 4차 기숙사형 청년주택 예비입주자 모집 공고",
+  "end": "2026-12-16",
+  "posted": "2026-12-03",
+  "who": "매입임대",
+  "note": "LH 공고 상태: 공고중",
+  "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021163&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
   "el": [
    {
     "n": "LH 임대",
@@ -6138,7 +6296,7 @@
  },
  {
   "sme": false,
-  "seen": "2026-12-03",
+  "seen": "2026-12-04",
   "id": "soco-6886",
   "src": "서울시 청년안심주택",
   "cat": "청년안심주택",
@@ -7060,5 +7218,1462 @@
   },
   "planScope": "auto",
   "who": "이번 모집: 청년·신혼부부 특별공급·일반공급"
+ },
+ {
+  "sme": false,
+  "seen": "2026-12-04",
+  "id": "soco-6920",
+  "src": "서울시 청년안심주택",
+  "cat": "청년안심주택",
+  "name": "신대방삼거리역 골드타워 추가모집공고",
+  "gu": "동작구",
+  "start": "2026-12-07",
+  "end": "2026-12-07",
+  "units": "1세대",
+  "posted": "2026-12-03",
+  "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6920&menuNo=400008",
+  "docUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=60534e6d863b4a53b6b7a7dcf88e9ca7&fileSn=1",
+  "plans": [
+   {
+    "g": "일반공급",
+    "room": "원룸",
+    "who": "청년",
+    "n": 110,
+    "dep": 78000000,
+    "rent": 270000,
+    "fee": 78760
+   },
+   {
+    "g": "일반공급",
+    "room": "1.5룸",
+    "who": "청년",
+    "n": 6,
+    "dep": 70000000,
+    "rent": 530000,
+    "fee": 107020
+   },
+   {
+    "g": "일반공급",
+    "room": "2룸",
+    "who": "청년, 신혼부부",
+    "n": 7,
+    "dep": 141000000,
+    "rent": 470000,
+    "fee": 133800
+   },
+   {
+    "g": "일반공급",
+    "room": "2룸",
+    "who": "청년, 신혼부부",
+    "n": 8,
+    "dep": 141000000,
+    "rent": 470000,
+    "fee": 133800
+   },
+   {
+    "g": "일반공급",
+    "room": "셰어형",
+    "who": "청년",
+    "n": 1,
+    "dep": 78500000,
+    "rent": 255000,
+    "fee": 76420
+   }
+  ],
+  "el": [
+   {
+    "n": "청년 일반공급",
+    "g": "일반공급",
+    "who": "청년",
+    "m": [
+     "single"
+    ],
+    "docM": [
+     "parent"
+    ],
+    "house": "me",
+    "age": [
+     19,
+     39
+    ],
+    "basis": "2026-12-03",
+    "car": 4542,
+    "v": 1
+   }
+  ],
+  "auto": {
+   "doc": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=60534e6d863b4a53b6b7a7dcf88e9ca7&fileSn=1",
+   "at": "2026-12-04",
+   "ok": true,
+   "std": 2026,
+   "groups": [
+    "일반공급"
+   ],
+   "who": [
+    "청년"
+   ],
+   "el": [
+    {
+     "n": "청년 일반공급",
+     "g": "일반공급",
+     "who": "청년",
+     "m": [
+      "single"
+     ],
+     "docM": [
+      "parent"
+     ],
+     "house": "me",
+     "age": [
+      19,
+      39
+     ],
+     "basis": "2026-12-03",
+     "car": 4542,
+     "v": 1
+    }
+   ]
+  },
+  "planScope": "auto",
+  "who": "이번 모집: 청년 일반공급"
+ },
+ {
+  "sme": false,
+  "seen": "2026-12-04",
+  "id": "soco-6921",
+  "src": "서울시 청년안심주택",
+  "cat": "청년안심주택",
+  "name": "고려대역 리스트안암 추가모집공고",
+  "gu": "동대문구",
+  "start": "2026-12-07",
+  "end": "2026-12-09",
+  "units": "예비자 모집",
+  "posted": "2026-12-03",
+  "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6921&menuNo=400008",
+  "docUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=d19bd4adb8cf440080197abe9c311749&fileSn=1",
+  "el": [
+   {
+    "n": "청년 특별공급",
+    "g": "특별공급",
+    "who": "청년",
+    "m": [
+     "single"
+    ],
+    "docM": [
+     "parent"
+    ],
+    "house": "me",
+    "age": [
+     19,
+     39
+    ],
+    "basis": "2026-12-03",
+    "car": 4542,
+    "v": 1,
+    "inc": [
+     null,
+     4576036,
+     7039524,
+     9802115,
+     10562642,
+     11192382
+    ],
+    "asset": 25100
+   },
+   {
+    "n": "신혼부부 특별공급",
+    "g": "특별공급",
+    "who": "신혼부부",
+    "m": [
+     "newly",
+     "engaged"
+    ],
+    "docM": [
+     "parent"
+    ],
+    "house": "all",
+    "age": [
+     19,
+     39
+    ],
+    "basis": "2026-12-03",
+    "car": 4542,
+    "v": 1,
+    "inc": [
+     null,
+     4576036,
+     7039524,
+     9802115,
+     10562642,
+     11192382
+    ],
+    "asset": 34500
+   },
+   {
+    "n": "청년 일반공급",
+    "g": "일반공급",
+    "who": "청년",
+    "m": [
+     "single"
+    ],
+    "docM": [
+     "parent"
+    ],
+    "house": "me",
+    "age": [
+     19,
+     39
+    ],
+    "basis": "2026-12-03",
+    "car": 4542,
+    "v": 1
+   },
+   {
+    "n": "신혼부부 일반공급",
+    "g": "일반공급",
+    "who": "신혼부부",
+    "m": [
+     "newly",
+     "engaged"
+    ],
+    "docM": [
+     "parent"
+    ],
+    "house": "all",
+    "age": [
+     19,
+     39
+    ],
+    "basis": "2026-12-03",
+    "car": 4542,
+    "v": 1
+   }
+  ],
+  "auto": {
+   "doc": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=d19bd4adb8cf440080197abe9c311749&fileSn=1",
+   "at": "2026-12-04",
+   "ok": true,
+   "std": 2026,
+   "groups": [
+    "특별공급",
+    "일반공급"
+   ],
+   "who": [
+    "청년",
+    "신혼부부"
+   ],
+   "el": [
+    {
+     "n": "청년 특별공급",
+     "g": "특별공급",
+     "who": "청년",
+     "m": [
+      "single"
+     ],
+     "docM": [
+      "parent"
+     ],
+     "house": "me",
+     "age": [
+      19,
+      39
+     ],
+     "basis": "2026-12-03",
+     "car": 4542,
+     "v": 1,
+     "inc": [
+      null,
+      4576036,
+      7039524,
+      9802115,
+      10562642,
+      11192382
+     ],
+     "asset": 25100
+    },
+    {
+     "n": "신혼부부 특별공급",
+     "g": "특별공급",
+     "who": "신혼부부",
+     "m": [
+      "newly",
+      "engaged"
+     ],
+     "docM": [
+      "parent"
+     ],
+     "house": "all",
+     "age": [
+      19,
+      39
+     ],
+     "basis": "2026-12-03",
+     "car": 4542,
+     "v": 1,
+     "inc": [
+      null,
+      4576036,
+      7039524,
+      9802115,
+      10562642,
+      11192382
+     ],
+     "asset": 34500
+    },
+    {
+     "n": "청년 일반공급",
+     "g": "일반공급",
+     "who": "청년",
+     "m": [
+      "single"
+     ],
+     "docM": [
+      "parent"
+     ],
+     "house": "me",
+     "age": [
+      19,
+      39
+     ],
+     "basis": "2026-12-03",
+     "car": 4542,
+     "v": 1
+    },
+    {
+     "n": "신혼부부 일반공급",
+     "g": "일반공급",
+     "who": "신혼부부",
+     "m": [
+      "newly",
+      "engaged"
+     ],
+     "docM": [
+      "parent"
+     ],
+     "house": "all",
+     "age": [
+      19,
+      39
+     ],
+     "basis": "2026-12-03",
+     "car": 4542,
+     "v": 1
+    }
+   ]
+  },
+  "planScope": "auto",
+  "who": "이번 모집: 청년·신혼부부 특별공급·일반공급"
+ },
+ {
+  "sme": false,
+  "seen": "2026-12-04",
+  "id": "soco-6922",
+  "src": "서울시 청년안심주택",
+  "cat": "청년안심주택",
+  "name": "숭곡초교역(예정) 성북펠릭스 추가모집공고",
+  "gu": "성북구",
+  "start": "2026-12-07",
+  "end": "2026-12-08",
+  "units": "2세대",
+  "posted": "2026-12-03",
+  "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6922&menuNo=400008",
+  "docUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=458404ac68ba484cba2a76fa474779a0&fileSn=1",
+  "plans": [
+   {
+    "g": "일반공급",
+    "room": "원룸",
+    "who": "청년",
+    "n": 46,
+    "dep": 56000000,
+    "rent": 370000,
+    "fee": 100000
+   },
+   {
+    "g": "일반공급",
+    "room": "원룸",
+    "who": "청년",
+    "n": 57,
+    "dep": 62000000,
+    "rent": 420000,
+    "fee": 100000
+   },
+   {
+    "g": "일반공급",
+    "room": "1.5룸",
+    "who": "청년, 신혼부부",
+    "n": 17,
+    "dep": 98000000,
+    "rent": 660000,
+    "fee": 200000
+   },
+   {
+    "g": "일반공급",
+    "room": "2룸",
+    "who": "청년, 신혼부부",
+    "n": 36,
+    "dep": 108000000,
+    "rent": 730000,
+    "fee": 210000
+   },
+   {
+    "g": "일반공급",
+    "room": "2룸",
+    "who": "청년, 신혼부부",
+    "n": 36,
+    "dep": 110000000,
+    "rent": 740000,
+    "fee": 250000
+   }
+  ],
+  "el": [
+   {
+    "n": "청년 일반공급",
+    "g": "일반공급",
+    "who": "청년",
+    "m": [
+     "single"
+    ],
+    "docM": [
+     "parent"
+    ],
+    "house": "me",
+    "age": [
+     19,
+     39
+    ],
+    "basis": "2026-12-03",
+    "car": 4542,
+    "v": 1
+   },
+   {
+    "n": "신혼부부 일반공급",
+    "g": "일반공급",
+    "who": "신혼부부",
+    "m": [
+     "newly",
+     "engaged"
+    ],
+    "docM": [
+     "parent"
+    ],
+    "house": "all",
+    "age": [
+     19,
+     39
+    ],
+    "basis": "2026-12-03",
+    "car": 4542,
+    "v": 1
+   }
+  ],
+  "auto": {
+   "doc": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=458404ac68ba484cba2a76fa474779a0&fileSn=1",
+   "at": "2026-12-04",
+   "ok": true,
+   "std": 2026,
+   "groups": [
+    "일반공급"
+   ],
+   "who": [
+    "청년",
+    "신혼부부"
+   ],
+   "el": [
+    {
+     "n": "청년 일반공급",
+     "g": "일반공급",
+     "who": "청년",
+     "m": [
+      "single"
+     ],
+     "docM": [
+      "parent"
+     ],
+     "house": "me",
+     "age": [
+      19,
+      39
+     ],
+     "basis": "2026-12-03",
+     "car": 4542,
+     "v": 1
+    },
+    {
+     "n": "신혼부부 일반공급",
+     "g": "일반공급",
+     "who": "신혼부부",
+     "m": [
+      "newly",
+      "engaged"
+     ],
+     "docM": [
+      "parent"
+     ],
+     "house": "all",
+     "age": [
+      19,
+      39
+     ],
+     "basis": "2026-12-03",
+     "car": 4542,
+     "v": 1
+    }
+   ]
+  },
+  "planScope": "auto",
+  "who": "이번 모집: 청년·신혼부부 일반공급"
+ },
+ {
+  "sme": false,
+  "seen": "2026-12-04",
+  "id": "soco-6923",
+  "src": "서울시 청년안심주택",
+  "cat": "청년안심주택",
+  "name": "신독산역 센트레빌 웨스트온 추가모집공고",
+  "gu": "금천구",
+  "start": "2026-12-05",
+  "end": "2026-12-10",
+  "units": "예비자 모집",
+  "posted": "2026-12-03",
+  "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6923&menuNo=400008",
+  "docUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=7a255bc9807b46cc89c957bdd0a161b4&fileSn=1",
+  "plans": [
+   {
+    "g": "특별공급",
+    "room": "원룸",
+    "who": "청년",
+    "n": 13,
+    "dep": 59000000,
+    "rent": 440000,
+    "fee": 135000
+   },
+   {
+    "g": "특별공급",
+    "room": "원룸",
+    "who": "청년",
+    "n": 3,
+    "dep": 59000000,
+    "rent": 440000,
+    "fee": 135000
+   },
+   {
+    "g": "특별공급",
+    "room": "원룸",
+    "who": "청년",
+    "n": 2,
+    "dep": 62000000,
+    "rent": 460000,
+    "fee": 135000
+   },
+   {
+    "g": "특별공급",
+    "room": "1.5룸",
+    "who": "신혼부부",
+    "n": 6,
+    "dep": 101000000,
+    "rent": 680000,
+    "fee": 171000
+   },
+   {
+    "g": "특별공급",
+    "room": "1.5룸",
+    "who": "신혼부부",
+    "n": 1,
+    "dep": 101000000,
+    "rent": 680000,
+    "fee": 171000
+   },
+   {
+    "g": "특별공급",
+    "room": "1.5룸",
+    "who": "신혼부부",
+    "n": 1,
+    "dep": 104000000,
+    "rent": 700000,
+    "fee": 180000
+   },
+   {
+    "g": "특별공급",
+    "room": "2룸",
+    "who": "신혼부부",
+    "n": 1,
+    "dep": 129000000,
+    "rent": 790000,
+    "fee": 243000
+   },
+   {
+    "g": "일반공급",
+    "room": "원룸",
+    "who": "청년",
+    "n": 49,
+    "dep": 60000000,
+    "rent": 560000,
+    "fee": 135000
+   },
+   {
+    "g": "일반공급",
+    "room": "원룸",
+    "who": "청년",
+    "n": 1,
+    "dep": 60000000,
+    "rent": 560000,
+    "fee": 135000
+   },
+   {
+    "g": "일반공급",
+    "room": "원룸",
+    "who": "청년",
+    "n": 4,
+    "dep": 63000000,
+    "rent": 590000,
+    "fee": 135000
+   },
+   {
+    "g": "일반공급",
+    "room": "1.5룸",
+    "who": "신혼부부",
+    "n": 27,
+    "dep": 103000000,
+    "rent": 870000,
+    "fee": 171000
+   },
+   {
+    "g": "일반공급",
+    "room": "1.5룸",
+    "who": "신혼부부",
+    "n": 4,
+    "dep": 103000000,
+    "rent": 870000,
+    "fee": 171000
+   },
+   {
+    "g": "일반공급",
+    "room": "1.5룸",
+    "who": "신혼부부",
+    "n": 7,
+    "dep": 105000000,
+    "rent": 900000,
+    "fee": 180000
+   },
+   {
+    "g": "일반공급",
+    "room": "2룸",
+    "who": "신혼부부",
+    "n": 3,
+    "dep": 131000000,
+    "rent": 1010000,
+    "fee": 243000
+   }
+  ],
+  "el": [
+   {
+    "n": "청년안심주택",
+    "age": [
+     19,
+     39
+    ],
+    "house": "me",
+    "v": 0
+   }
+  ],
+  "auto": {
+   "doc": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=7a255bc9807b46cc89c957bdd0a161b4&fileSn=1",
+   "at": "2026-12-04",
+   "ok": false,
+   "why": "공급 대상을 찾지 못함"
+  }
+ },
+ {
+  "sme": false,
+  "seen": "2026-12-04",
+  "id": "soco-6924",
+  "src": "서울시 청년안심주택",
+  "cat": "청년안심주택",
+  "name": "건대입구역 더포디엄830 추가모집공고",
+  "gu": "광진구",
+  "start": "2026-12-07",
+  "end": "2026-12-08",
+  "units": "5세대",
+  "posted": "2026-12-03",
+  "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6924&menuNo=400008",
+  "docUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=4214e57db01f4b8b997964e86cc51a06&fileSn=1",
+  "plans": [
+   {
+    "g": "일반공급",
+    "room": "원룸",
+    "who": "청년",
+    "n": 57,
+    "dep": 93000000,
+    "rent": 620000,
+    "fee": 120960
+   },
+   {
+    "g": "일반공급",
+    "room": "원룸",
+    "who": "청년",
+    "n": 158,
+    "dep": 93000000,
+    "rent": 620000,
+    "fee": 121960
+   },
+   {
+    "g": "일반공급",
+    "room": "1.5룸",
+    "who": "청년, 신혼부부",
+    "n": 13,
+    "dep": 173000000,
+    "rent": 1160000,
+    "fee": 223050
+   },
+   {
+    "g": "일반공급",
+    "room": "1.5룸",
+    "who": "청년, 신혼부부",
+    "n": 22,
+    "dep": 173000000,
+    "rent": 1160000,
+    "fee": 228050
+   }
+  ],
+  "el": [
+   {
+    "n": "청년 일반공급",
+    "g": "일반공급",
+    "who": "청년",
+    "m": [
+     "single"
+    ],
+    "docM": [
+     "parent"
+    ],
+    "house": "me",
+    "age": [
+     19,
+     39
+    ],
+    "basis": "2026-12-03",
+    "car": 4542,
+    "v": 1
+   }
+  ],
+  "auto": {
+   "doc": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=4214e57db01f4b8b997964e86cc51a06&fileSn=1",
+   "at": "2026-12-04",
+   "ok": true,
+   "std": 2026,
+   "groups": [
+    "일반공급"
+   ],
+   "who": [
+    "청년"
+   ],
+   "el": [
+    {
+     "n": "청년 일반공급",
+     "g": "일반공급",
+     "who": "청년",
+     "m": [
+      "single"
+     ],
+     "docM": [
+      "parent"
+     ],
+     "house": "me",
+     "age": [
+      19,
+      39
+     ],
+     "basis": "2026-12-03",
+     "car": 4542,
+     "v": 1
+    }
+   ]
+  },
+  "planScope": "auto",
+  "who": "이번 모집: 청년 일반공급"
+ },
+ {
+  "sme": false,
+  "seen": "2026-12-04",
+  "id": "soco-6925",
+  "src": "서울시 청년안심주택",
+  "cat": "청년안심주택",
+  "name": "양재역 도곡 더써밋타워 추가모집공고",
+  "gu": "강남구",
+  "start": "2026-12-07",
+  "end": "2026-12-07",
+  "units": "1세대",
+  "posted": "2026-12-03",
+  "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6925&menuNo=400008",
+  "docUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=c91e0881a87d49a1baf17e27e7adc642&fileSn=1",
+  "plans": [
+   {
+    "g": "일반공급",
+    "room": "원룸",
+    "who": "청년",
+    "n": 20,
+    "dep": 128000000,
+    "rent": 500000,
+    "fee": 103020
+   },
+   {
+    "g": "일반공급",
+    "room": "원룸",
+    "who": "청년",
+    "n": 60,
+    "dep": 128000000,
+    "rent": 500000,
+    "fee": 103370
+   },
+   {
+    "g": "일반공급",
+    "room": "원룸",
+    "who": "청년",
+    "n": 9,
+    "dep": 129000000,
+    "rent": 500000,
+    "fee": 103020
+   },
+   {
+    "g": "일반공급",
+    "room": "1.5룸",
+    "who": "청년,신혼부부",
+    "n": 7,
+    "dep": 215000000,
+    "rent": 840000,
+    "fee": 201680
+   },
+   {
+    "g": "일반공급",
+    "room": "1.5룸",
+    "who": "청년,신혼부부",
+    "n": 5,
+    "dep": 218000000,
+    "rent": 850000,
+    "fee": 203940
+   },
+   {
+    "g": "일반공급",
+    "room": "1.5룸",
+    "who": "청년,신혼부부",
+    "n": 4,
+    "dep": 220000000,
+    "rent": 860000,
+    "fee": 205700
+   }
+  ],
+  "el": [
+   {
+    "n": "청년 일반공급",
+    "g": "일반공급",
+    "who": "청년",
+    "m": [
+     "single"
+    ],
+    "docM": [
+     "parent"
+    ],
+    "house": "me",
+    "age": [
+     19,
+     39
+    ],
+    "basis": "2026-12-03",
+    "car": 4542,
+    "v": 1
+   }
+  ],
+  "auto": {
+   "doc": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=c91e0881a87d49a1baf17e27e7adc642&fileSn=1",
+   "at": "2026-12-04",
+   "ok": true,
+   "std": 2026,
+   "groups": [
+    "일반공급"
+   ],
+   "who": [
+    "청년"
+   ],
+   "el": [
+    {
+     "n": "청년 일반공급",
+     "g": "일반공급",
+     "who": "청년",
+     "m": [
+      "single"
+     ],
+     "docM": [
+      "parent"
+     ],
+     "house": "me",
+     "age": [
+      19,
+      39
+     ],
+     "basis": "2026-12-03",
+     "car": 4542,
+     "v": 1
+    }
+   ]
+  },
+  "planScope": "auto",
+  "who": "이번 모집: 청년 일반공급"
+ },
+ {
+  "sme": false,
+  "seen": "2026-12-04",
+  "id": "soco-6926",
+  "src": "서울시 청년안심주택",
+  "cat": "청년안심주택",
+  "name": "종암경찰서역(예정) 라온프라이빗 종암 추가모집공고",
+  "gu": "성북구",
+  "start": "2026-12-07",
+  "end": "2026-12-07",
+  "units": "1세대",
+  "posted": "2026-12-03",
+  "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6926&menuNo=400008",
+  "docUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=b0c649d7faea44e999472138e4898136&fileSn=1",
+  "el": [
+   {
+    "n": "청년 일반공급",
+    "g": "일반공급",
+    "who": "청년",
+    "m": [
+     "single"
+    ],
+    "docM": [
+     "parent"
+    ],
+    "house": "me",
+    "age": [
+     19,
+     39
+    ],
+    "basis": "2026-12-03",
+    "car": 4542,
+    "v": 1
+   },
+   {
+    "n": "신혼부부 일반공급",
+    "g": "일반공급",
+    "who": "신혼부부",
+    "m": [
+     "newly",
+     "engaged"
+    ],
+    "docM": [
+     "parent"
+    ],
+    "house": "all",
+    "age": [
+     19,
+     39
+    ],
+    "basis": "2026-12-03",
+    "car": 4542,
+    "v": 1
+   }
+  ],
+  "auto": {
+   "doc": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=b0c649d7faea44e999472138e4898136&fileSn=1",
+   "at": "2026-12-04",
+   "ok": true,
+   "std": 2026,
+   "groups": [
+    "일반공급"
+   ],
+   "who": [
+    "청년",
+    "신혼부부"
+   ],
+   "el": [
+    {
+     "n": "청년 일반공급",
+     "g": "일반공급",
+     "who": "청년",
+     "m": [
+      "single"
+     ],
+     "docM": [
+      "parent"
+     ],
+     "house": "me",
+     "age": [
+      19,
+      39
+     ],
+     "basis": "2026-12-03",
+     "car": 4542,
+     "v": 1
+    },
+    {
+     "n": "신혼부부 일반공급",
+     "g": "일반공급",
+     "who": "신혼부부",
+     "m": [
+      "newly",
+      "engaged"
+     ],
+     "docM": [
+      "parent"
+     ],
+     "house": "all",
+     "age": [
+      19,
+      39
+     ],
+     "basis": "2026-12-03",
+     "car": 4542,
+     "v": 1
+    }
+   ]
+  },
+  "planScope": "auto",
+  "who": "이번 모집: 청년·신혼부부 일반공급"
+ },
+ {
+  "sme": false,
+  "seen": "2026-12-04",
+  "id": "soco-6927",
+  "src": "서울시 청년안심주택",
+  "cat": "청년안심주택",
+  "name": "공덕역 e·seo(이서) 추가모집공고",
+  "gu": "마포구",
+  "start": "2026-12-07",
+  "end": "2026-12-09",
+  "units": "16세대",
+  "posted": "2026-12-03",
+  "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6927&menuNo=400008",
+  "docUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=6f0972c16d054632957fbde4d5b3d7b4&fileSn=1",
+  "plans": [
+   {
+    "g": "일반공급",
+    "room": "원룸",
+    "who": "청년",
+    "n": 77,
+    "dep": 72700000,
+    "rent": 630000,
+    "fee": 84700
+   },
+   {
+    "g": "일반공급",
+    "room": "원룸",
+    "who": "청년",
+    "n": 5,
+    "dep": 75800000,
+    "rent": 660000,
+    "fee": 88600
+   },
+   {
+    "g": "일반공급",
+    "room": "원룸",
+    "who": "청년",
+    "n": 3,
+    "dep": 75800000,
+    "rent": 660000,
+    "fee": 89400
+   },
+   {
+    "g": "일반공급",
+    "room": "1.5룸",
+    "who": "청년, 신혼부부",
+    "n": 1,
+    "dep": 128200000,
+    "rent": 1090000,
+    "fee": 174500
+   },
+   {
+    "g": "일반공급",
+    "room": "1.5룸",
+    "who": "청년, 신혼부부",
+    "n": 41,
+    "dep": 145600000,
+    "rent": 1240000,
+    "fee": 198800
+   },
+   {
+    "g": "일반공급",
+    "room": "2룸",
+    "who": "청년, 신혼부부",
+    "n": 12,
+    "dep": 165400000,
+    "rent": 1410000,
+    "fee": 232200
+   }
+  ],
+  "el": [
+   {
+    "n": "청년 일반공급",
+    "g": "일반공급",
+    "who": "청년",
+    "m": [
+     "single"
+    ],
+    "docM": [
+     "parent"
+    ],
+    "house": "me",
+    "age": [
+     19,
+     39
+    ],
+    "basis": "2026-12-03",
+    "car": 4542,
+    "v": 1
+   },
+   {
+    "n": "신혼부부 일반공급",
+    "g": "일반공급",
+    "who": "신혼부부",
+    "m": [
+     "newly",
+     "engaged"
+    ],
+    "docM": [
+     "parent"
+    ],
+    "house": "all",
+    "age": [
+     19,
+     39
+    ],
+    "basis": "2026-12-03",
+    "car": 4542,
+    "v": 1
+   }
+  ],
+  "auto": {
+   "doc": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=6f0972c16d054632957fbde4d5b3d7b4&fileSn=1",
+   "at": "2026-12-04",
+   "ok": true,
+   "std": 2026,
+   "groups": [
+    "일반공급"
+   ],
+   "who": [
+    "청년",
+    "신혼부부"
+   ],
+   "el": [
+    {
+     "n": "청년 일반공급",
+     "g": "일반공급",
+     "who": "청년",
+     "m": [
+      "single"
+     ],
+     "docM": [
+      "parent"
+     ],
+     "house": "me",
+     "age": [
+      19,
+      39
+     ],
+     "basis": "2026-12-03",
+     "car": 4542,
+     "v": 1
+    },
+    {
+     "n": "신혼부부 일반공급",
+     "g": "일반공급",
+     "who": "신혼부부",
+     "m": [
+      "newly",
+      "engaged"
+     ],
+     "docM": [
+      "parent"
+     ],
+     "house": "all",
+     "age": [
+      19,
+      39
+     ],
+     "basis": "2026-12-03",
+     "car": 4542,
+     "v": 1
+    }
+   ]
+  },
+  "planScope": "auto",
+  "who": "이번 모집: 청년·신혼부부 일반공급"
+ },
+ {
+  "sme": false,
+  "seen": "2026-12-04",
+  "id": "soco-6928",
+  "src": "서울시 청년안심주택",
+  "cat": "청년안심주택",
+  "name": "왕십리역 라봄성동 추가모집공고",
+  "gu": "성동구",
+  "start": "2026-12-04",
+  "end": "2026-12-07",
+  "units": "예비자 모집",
+  "posted": "2026-12-03",
+  "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6928&menuNo=400008",
+  "docUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=afc0bb01425f42d593ed184be4454e30&fileSn=1",
+  "plans": [
+   {
+    "g": "일반공급",
+    "room": "원룸",
+    "who": "청년",
+    "n": 17,
+    "dep": 114000000,
+    "rent": 490000,
+    "fee": 130000
+   },
+   {
+    "g": "일반공급",
+    "room": "원룸",
+    "who": "청년",
+    "n": 9,
+    "dep": 114000000,
+    "rent": 490000,
+    "fee": 140000
+   },
+   {
+    "g": "일반공급",
+    "room": "원룸",
+    "who": "청년",
+    "n": 62,
+    "dep": 119000000,
+    "rent": 510000,
+    "fee": 150000
+   },
+   {
+    "g": "일반공급",
+    "room": "원룸",
+    "who": "청년",
+    "n": 8,
+    "dep": 143000000,
+    "rent": 490000,
+    "fee": 160000
+   },
+   {
+    "g": "일반공급",
+    "room": "원룸",
+    "who": "청년",
+    "n": 7,
+    "dep": 142000000,
+    "rent": 500000,
+    "fee": 170000
+   },
+   {
+    "g": "일반공급",
+    "room": "1.5룸",
+    "who": "청년, 신혼부부",
+    "n": 39,
+    "dep": 190000000,
+    "rent": 630000,
+    "fee": 180000
+   },
+   {
+    "g": "일반공급",
+    "room": "1.5룸",
+    "who": "청년, 신혼부부",
+    "n": 2,
+    "dep": 190000000,
+    "rent": 630000,
+    "fee": 190000
+   }
+  ],
+  "el": [
+   {
+    "n": "청년 일반공급",
+    "g": "일반공급",
+    "who": "청년",
+    "m": [
+     "single"
+    ],
+    "docM": [
+     "parent"
+    ],
+    "house": "me",
+    "age": [
+     19,
+     39
+    ],
+    "basis": "2026-11-26",
+    "car": 4542,
+    "v": 1
+   }
+  ],
+  "auto": {
+   "doc": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=afc0bb01425f42d593ed184be4454e30&fileSn=1",
+   "at": "2026-12-04",
+   "ok": true,
+   "std": 2026,
+   "groups": [
+    "일반공급"
+   ],
+   "who": [
+    "청년"
+   ],
+   "el": [
+    {
+     "n": "청년 일반공급",
+     "g": "일반공급",
+     "who": "청년",
+     "m": [
+      "single"
+     ],
+     "docM": [
+      "parent"
+     ],
+     "house": "me",
+     "age": [
+      19,
+      39
+     ],
+     "basis": "2026-11-26",
+     "car": 4542,
+     "v": 1
+    }
+   ]
+  },
+  "planScope": "auto",
+  "who": "이번 모집: 청년 일반공급"
+ },
+ {
+  "sme": false,
+  "seen": "2026-12-04",
+  "id": "soco-6929",
+  "src": "서울시 청년안심주택",
+  "cat": "청년안심주택",
+  "name": "미아사거리역 미아 헤리츠타워 추가모집공고",
+  "gu": "성북구",
+  "start": "2026-12-07",
+  "end": "2026-12-09",
+  "units": "예비자 모집",
+  "posted": "2026-12-03",
+  "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6929&menuNo=400008",
+  "docUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=82d306bf6dc44c5dbc3582c64b28370c&fileSn=1",
+  "plans": [
+   {
+    "g": "일반공급",
+    "room": "원룸",
+    "who": "청년",
+    "n": 27,
+    "dep": 166000000,
+    "rent": 280000,
+    "fee": 74238
+   },
+   {
+    "g": "일반공급",
+    "room": "1.5룸",
+    "who": "청년, 신혼부부",
+    "n": 51,
+    "dep": 286000000,
+    "rent": 480000,
+    "fee": 136523
+   },
+   {
+    "g": "일반공급",
+    "room": "3룸",
+    "who": "신혼부부",
+    "n": 30,
+    "dep": 412000000,
+    "rent": 700000,
+    "fee": 221001
+   }
+  ],
+  "el": [
+   {
+    "n": "청년 일반공급",
+    "g": "일반공급",
+    "who": "청년",
+    "m": [
+     "single"
+    ],
+    "docM": [
+     "parent"
+    ],
+    "house": "me",
+    "age": [
+     19,
+     39
+    ],
+    "basis": "2026-12-03",
+    "car": 4542,
+    "v": 1
+   },
+   {
+    "n": "신혼부부 일반공급",
+    "g": "일반공급",
+    "who": "신혼부부",
+    "m": [
+     "newly",
+     "engaged"
+    ],
+    "docM": [
+     "parent"
+    ],
+    "house": "all",
+    "age": [
+     19,
+     39
+    ],
+    "basis": "2026-12-03",
+    "car": 4542,
+    "v": 1
+   }
+  ],
+  "auto": {
+   "doc": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=82d306bf6dc44c5dbc3582c64b28370c&fileSn=1",
+   "at": "2026-12-04",
+   "ok": true,
+   "std": 2026,
+   "groups": [
+    "일반공급"
+   ],
+   "who": [
+    "청년",
+    "신혼부부"
+   ],
+   "el": [
+    {
+     "n": "청년 일반공급",
+     "g": "일반공급",
+     "who": "청년",
+     "m": [
+      "single"
+     ],
+     "docM": [
+      "parent"
+     ],
+     "house": "me",
+     "age": [
+      19,
+      39
+     ],
+     "basis": "2026-12-03",
+     "car": 4542,
+     "v": 1
+    },
+    {
+     "n": "신혼부부 일반공급",
+     "g": "일반공급",
+     "who": "신혼부부",
+     "m": [
+      "newly",
+      "engaged"
+     ],
+     "docM": [
+      "parent"
+     ],
+     "house": "all",
+     "age": [
+      19,
+      39
+     ],
+     "basis": "2026-12-03",
+     "car": 4542,
+     "v": 1
+    }
+   ]
+  },
+  "planScope": "auto",
+  "who": "이번 모집: 청년·신혼부부 일반공급"
  }
 ]
