@@ -1361,6 +1361,121 @@
   ]
  },
  {
+  "sme": true,
+  "seen": "2026-12-17",
+  "id": "mss-1073390",
+  "src": "서울중기청",
+  "cat": "중기청 추천",
+  "name": "북서울 하늘채 시그니프 1BL",
+  "gu": "강북구",
+  "start": "2026-12-17",
+  "end": "2026-12-22",
+  "ann": "2027-01-19",
+  "units": "2세대(예비 2)",
+  "who": "중소기업 5년 이상(동일 기업 3년 이상) 재직, 무주택 세대구성원",
+  "url": "https://www.mss.go.kr/site/seoul/ex/bbs/View.do?cbIdx=359&bcIdx=1073390&parentSeq=1073390",
+  "el": [
+   {
+    "n": "중소기업 재직자 추천",
+    "sme": true,
+    "house": "all",
+    "bank": true
+   }
+  ]
+ },
+ {
+  "sme": true,
+  "seen": "2026-12-17",
+  "id": "mss-1073391",
+  "src": "서울중기청",
+  "cat": "중기청 추천",
+  "name": "북서울 하늘채 시그니프 2BL",
+  "gu": "강북구",
+  "start": "2026-12-17",
+  "end": "2026-12-22",
+  "ann": "2027-01-19",
+  "units": "3세대(예비 3)",
+  "who": "중소기업 5년 이상(동일 기업 3년 이상) 재직, 무주택 세대구성원",
+  "url": "https://www.mss.go.kr/site/seoul/ex/bbs/View.do?cbIdx=359&bcIdx=1073391&parentSeq=1073391",
+  "el": [
+   {
+    "n": "중소기업 재직자 추천",
+    "sme": true,
+    "house": "all",
+    "bank": true
+   }
+  ]
+ },
+ {
+  "sme": true,
+  "seen": "2026-12-17",
+  "id": "mss-1073392",
+  "src": "서울중기청",
+  "cat": "중기청 추천",
+  "name": "북서울 하늘채 시그니프 3BL",
+  "gu": "강북구",
+  "start": "2026-12-17",
+  "end": "2026-12-22",
+  "ann": "2027-01-19",
+  "units": "4세대(예비 4)",
+  "who": "중소기업 5년 이상(동일 기업 3년 이상) 재직, 무주택 세대구성원",
+  "url": "https://www.mss.go.kr/site/seoul/ex/bbs/View.do?cbIdx=359&bcIdx=1073392&parentSeq=1073392",
+  "el": [
+   {
+    "n": "중소기업 재직자 추천",
+    "sme": true,
+    "house": "all",
+    "bank": true
+   }
+  ]
+ },
+ {
+  "sme": true,
+  "seen": "2026-12-17",
+  "id": "mss-1073393",
+  "src": "서울중기청",
+  "cat": "중기청 추천",
+  "name": "북서울 하늘채 시그니프 4BL",
+  "gu": "강북구",
+  "start": "2026-12-17",
+  "end": "2026-12-22",
+  "ann": "2027-01-19",
+  "units": "2세대(예비 2)",
+  "who": "중소기업 5년 이상(동일 기업 3년 이상) 재직, 무주택 세대구성원",
+  "url": "https://www.mss.go.kr/site/seoul/ex/bbs/View.do?cbIdx=359&bcIdx=1073393&parentSeq=1073393",
+  "el": [
+   {
+    "n": "중소기업 재직자 추천",
+    "sme": true,
+    "house": "all",
+    "bank": true
+   }
+  ]
+ },
+ {
+  "sme": true,
+  "seen": "2026-12-17",
+  "id": "mss-1073394",
+  "src": "서울중기청",
+  "cat": "중기청 추천",
+  "name": "북서울 하늘채 시그니프 5BL",
+  "gu": "강북구",
+  "start": "2026-12-17",
+  "end": "2026-12-22",
+  "ann": "2027-01-19",
+  "units": "1세대(예비 1)",
+  "who": "중소기업 5년 이상(동일 기업 3년 이상) 재직, 무주택 세대구성원",
+  "url": "https://www.mss.go.kr/site/seoul/ex/bbs/View.do?cbIdx=359&bcIdx=1073394&parentSeq=1073394",
+  "el": [
+   {
+    "n": "중소기업 재직자 추천",
+    "sme": true,
+    "house": "all",
+    "bank": true
+   }
+  ]
+ },
+ {
   "id": "sh-311908",
   "cat": "SH 임대",
   "el": [
@@ -8854,7 +8969,7 @@
  },
  {
   "sme": false,
-  "seen": "2026-12-16",
+  "seen": "2026-12-17",
   "id": "soco-6931",
   "src": "서울시 청년안심주택",
   "cat": "청년안심주택",
