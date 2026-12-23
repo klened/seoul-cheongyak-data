@@ -430,6 +430,69 @@
   ]
  },
  {
+  "sme": false,
+  "seen": "2026-12-23",
+  "id": "ah-2026000651",
+  "src": "청약홈",
+  "cat": "아파트 분양",
+  "name": "영등포자이 디그니티(조합원 취소분)",
+  "gu": "영등포구",
+  "start": "2027-01-04",
+  "end": "2027-01-06",
+  "ann": "2027-01-12",
+  "units": "4세대",
+  "who": "민영 분양주택",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000651&pblancNo=2026000651",
+  "types": [
+   {
+    "t": "059.9921A",
+    "area": 59.9921,
+    "gen": 1,
+    "spec": 0,
+    "n": 1,
+    "amt": 183400
+   },
+   {
+    "t": "059.9318C",
+    "area": 59.9318,
+    "gen": 1,
+    "spec": 0,
+    "n": 1,
+    "amt": 183400
+   },
+   {
+    "t": "084.9087A",
+    "area": 84.9087,
+    "gen": 1,
+    "spec": 0,
+    "n": 1,
+    "amt": 239400
+   },
+   {
+    "t": "084.8353B",
+    "area": 84.8353,
+    "gen": 1,
+    "spec": 0,
+    "n": 1,
+    "amt": 234600
+   }
+  ],
+  "moveIn": "2027년 1월",
+  "flags": "투기과열지구, 청약과열지역, 정비사업 공급대상 입주자모집공고 공급대상 주택 구분 주택형 주택공급면적 (주거전",
+  "docUrl": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000651&pblancNo=2026000651&atchmnflSeqNo=2070058&atchmnflSn=2",
+  "el": [
+   {
+    "n": "분양",
+    "age": [
+     19,
+     200
+    ],
+    "bank": true,
+    "v": 0
+   }
+  ]
+ },
+ {
   "id": "ahr-2026910270",
   "ann": "2026-11-02",
   "cat": "무순위·임의공급",
@@ -495,6 +558,33 @@
   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910314&pblancNo=2026910314",
   "moveIn": "2027년 3월",
   "docUrl": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910314&pblancNo=2026910314&atchmnflSeqNo=2050198&atchmnflSn=2",
+  "el": [
+   {
+    "n": "무순위·임의공급",
+    "age": [
+     19,
+     200
+    ],
+    "v": 0
+   }
+  ]
+ },
+ {
+  "sme": false,
+  "seen": "2026-12-23",
+  "id": "ahr-2026910327",
+  "src": "청약홈",
+  "cat": "무순위·임의공급",
+  "name": "해링턴 플레이스 문래",
+  "gu": "영등포구",
+  "start": "2026-12-28",
+  "end": "2026-12-28",
+  "ann": "2027-01-04",
+  "units": "128세대",
+  "who": "무순위(사후)",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910327&pblancNo=2026910327",
+  "moveIn": "2030년 3월",
+  "docUrl": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910327&pblancNo=2026910327&atchmnflSeqNo=2070004&atchmnflSn=2",
   "el": [
    {
     "n": "무순위·임의공급",
@@ -1135,6 +1225,29 @@
   "who": "행복주택",
   "note": "LH 공고 상태: 공고중",
   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021131&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+  "el": [
+   {
+    "n": "LH 임대",
+    "age": [
+     19,
+     200
+    ],
+    "v": 0
+   }
+  ]
+ },
+ {
+  "sme": false,
+  "seen": "2026-12-23",
+  "id": "lh-2015122300021142",
+  "src": "LH",
+  "cat": "LH 임대",
+  "name": "서울공릉, 서울양원S1BL 행복주택 예비입주자 모집공고",
+  "end": "2027-01-06",
+  "posted": "2026-12-22",
+  "who": "행복주택",
+  "note": "LH 공고 상태: 공고중",
+  "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021142&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
   "el": [
    {
     "n": "LH 임대",
@@ -10540,7 +10653,7 @@
  },
  {
   "sme": false,
-  "seen": "2026-12-22",
+  "seen": "2026-12-23",
   "id": "soco-6941",
   "src": "서울시 청년안심주택",
   "cat": "청년안심주택",
