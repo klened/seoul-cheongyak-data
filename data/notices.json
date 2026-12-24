@@ -685,6 +685,50 @@
   ]
  },
  {
+  "sme": false,
+  "seen": "2026-12-24",
+  "id": "ahr-2026930054",
+  "src": "청약홈",
+  "cat": "무순위·임의공급",
+  "name": "동작 보라매역 프리센트",
+  "gu": "동작구",
+  "start": "2026-12-29",
+  "end": "2026-12-30",
+  "ann": "2027-01-05",
+  "units": "2세대",
+  "who": "불법행위 재공급",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930054&pblancNo=2026930054",
+  "types": [
+   {
+    "t": "042.7600C",
+    "area": 42.76,
+    "gen": 1,
+    "spec": 0,
+    "n": 1,
+    "amt": 66100
+   },
+   {
+    "t": "043.2110D",
+    "area": 43.211,
+    "gen": 0,
+    "spec": 1,
+    "n": 1,
+    "amt": 68700
+   }
+  ],
+  "docUrl": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026930054&pblancNo=2026930054&atchmnflSeqNo=2070041&atchmnflSn=4",
+  "el": [
+   {
+    "n": "무순위·임의공급",
+    "age": [
+     19,
+     200
+    ],
+    "v": 0
+   }
+  ]
+ },
+ {
   "id": "ahr-2026940227",
   "ann": "2026-10-30",
   "cat": "무순위·임의공급",
@@ -1156,6 +1200,40 @@
    }
   ],
   "docUrl": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026950102&pblancNo=2026950102&atchmnflSeqNo=2036010&atchmnflSn=3",
+  "el": [
+   {
+    "n": "오피스텔·도시형",
+    "age": [
+     19,
+     200
+    ],
+    "v": 0
+   }
+  ]
+ },
+ {
+  "sme": false,
+  "seen": "2026-12-24",
+  "id": "ahx-2026950104",
+  "src": "청약홈",
+  "cat": "오피스텔·도시형",
+  "name": "선유 노블레르",
+  "gu": "영등포구",
+  "start": "2026-12-29",
+  "end": "2027-01-05",
+  "ann": "2027-01-08",
+  "units": "6세대",
+  "who": "오피스텔",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026950104&pblancNo=2026950104&houseSecd=02",
+  "types": [
+   {
+    "t": "A",
+    "area": 49.37,
+    "n": 6,
+    "amt": 59670
+   }
+  ],
+  "docUrl": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026950104&pblancNo=2026950104&atchmnflSeqNo=2045146&atchmnflSn=4",
   "el": [
    {
     "n": "오피스텔·도시형",
@@ -2017,6 +2095,27 @@
   "units": "총 823세대",
   "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=315160",
   "posted": "2026-12-21",
+  "el": [
+   {
+    "n": "SH 임대",
+    "age": [
+     19,
+     200
+    ],
+    "v": 0
+   }
+  ]
+ },
+ {
+  "sme": false,
+  "seen": "2026-12-24",
+  "id": "sh-315316",
+  "src": "SH",
+  "cat": "SH 임대",
+  "name": "2026년 3차 행복주택 입주자 모집공고(2026.12.23. 공고)",
+  "units": "재공급 486 호",
+  "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=315316",
+  "posted": "2026-12-23",
   "el": [
    {
     "n": "SH 임대",
