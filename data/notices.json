@@ -825,6 +825,33 @@
  },
  {
   "sme": false,
+  "seen": "2026-12-28",
+  "id": "ahr-2026910322",
+  "src": "청약홈",
+  "cat": "무순위·임의공급",
+  "name": "청계 노르웨이숲(15차)",
+  "gu": "중구",
+  "start": "2027-01-04",
+  "end": "2027-01-05",
+  "ann": "2027-01-08",
+  "units": "10세대",
+  "who": "무순위(사후)",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910322&pblancNo=2026910322",
+  "moveIn": "2028년 7월",
+  "docUrl": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910322&pblancNo=2026910322&atchmnflSeqNo=2048129&atchmnflSn=4",
+  "el": [
+   {
+    "n": "무순위·임의공급",
+    "age": [
+     19,
+     200
+    ],
+    "v": 0
+   }
+  ]
+ },
+ {
+  "sme": false,
   "seen": "2026-12-23",
   "id": "ahr-2026910327",
   "src": "청약홈",
@@ -12269,7 +12296,7 @@
  },
  {
   "sme": false,
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "id": "soco-6950",
   "src": "서울시 청년안심주택",
   "cat": "청년안심주택",
@@ -12432,7 +12459,7 @@
  },
  {
   "sme": false,
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "id": "soco-6951",
   "src": "서울시 청년안심주택",
   "cat": "청년안심주택",
@@ -13142,7 +13169,7 @@
  },
  {
   "sme": false,
-  "seen": "2026-12-27",
+  "seen": "2026-12-28",
   "id": "soco-6954",
   "src": "서울시 청년안심주택",
   "cat": "청년안심주택",
