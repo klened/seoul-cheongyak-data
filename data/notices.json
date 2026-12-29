@@ -2432,6 +2432,27 @@
   ]
  },
  {
+  "sme": false,
+  "seen": "2026-12-29",
+  "id": "sh-315686",
+  "src": "SH",
+  "cat": "SH 임대",
+  "name": "2026년 2차 청년 매입임대주택 입주자 모집공고(2026. 12. 28.)",
+  "units": "총 700호",
+  "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=315686",
+  "posted": "2026-12-28",
+  "el": [
+   {
+    "n": "SH 임대",
+    "age": [
+     19,
+     200
+    ],
+    "v": 0
+   }
+  ]
+ },
+ {
   "id": "soco-6703",
   "cat": "청년안심주택",
   "el": [
@@ -11833,6 +11854,35 @@
  },
  {
   "sme": false,
+  "seen": "2026-12-29",
+  "id": "soco-6946",
+  "src": "서울시 청년안심주택",
+  "cat": "청년안심주택",
+  "name": "2026년 3차 청년안심주택 모집공고",
+  "start": "2027-01-25",
+  "posted": "2026-12-28",
+  "url": "https://soco.seoul.go.kr/youth/bbs/BMSR00015/view.do?boardId=6946&menuNo=400008",
+  "docUrl": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=198ed4f62a6348fa8f9f8166f2d46700&fileSn=1",
+  "el": [
+   {
+    "n": "청년안심주택",
+    "age": [
+     19,
+     39
+    ],
+    "house": "me",
+    "v": 0
+   }
+  ],
+  "auto": {
+   "doc": "https://soco.seoul.go.kr/coHouse/cmmn/file/fileDown.do?atchFileId=198ed4f62a6348fa8f9f8166f2d46700&fileSn=1",
+   "at": "2026-12-29",
+   "ok": false,
+   "why": "공급 구분을 찾지 못함"
+  }
+ },
+ {
+  "sme": false,
   "seen": "2026-12-25",
   "id": "soco-6947",
   "src": "서울시 청년안심주택",
@@ -12459,7 +12509,7 @@
  },
  {
   "sme": false,
-  "seen": "2026-12-28",
+  "seen": "2026-12-29",
   "id": "soco-6951",
   "src": "서울시 청년안심주택",
   "cat": "청년안심주택",
@@ -13169,7 +13219,7 @@
  },
  {
   "sme": false,
-  "seen": "2026-12-28",
+  "seen": "2026-12-29",
   "id": "soco-6954",
   "src": "서울시 청년안심주택",
   "cat": "청년안심주택",
